@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="brand/lockup-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="brand/lockup-light.svg">
-  <img alt="Stratus" src="brand/lockup-light.svg" height="36">
+  <source media="(prefers-color-scheme: dark)" srcset="brand/lockup-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="brand/lockup-light.png">
+  <img alt="Stratus" src="brand/lockup-light.png" height="36">
 </picture>
 
 <p>
@@ -21,9 +21,9 @@ Most AI coding tools work as a black box inside a single chat thread: the model 
 Stratus moves coordination, verification, and safety out of the prompt and into a local backend on your machine. You operate like the head of an engineering organization: you set goals, approve design calls, and watch every active job move across stages on one Work screen, while the backend enforces the rules between every step.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="brand/workflow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="brand/workflow-light.svg">
-  <img alt="Stratus pipeline: Triage and Plan, Build, Verify and Review, Land and Learn" src="brand/workflow-light.svg" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="brand/pipeline-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="brand/pipeline-light.png">
+  <img alt="Stratus pipeline: Triage and Plan, Build, Verify and Review, Land and Learn" src="brand/pipeline-light.png" width="880">
 </picture>
 
 ## How it works
