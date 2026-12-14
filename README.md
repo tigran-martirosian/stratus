@@ -1,10 +1,20 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="brand/lockup-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="brand/lockup-light.png">
-  <img alt="Stratus" src="brand/lockup-light.png" height="36">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/hero-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="brand/hero-light.png">
+    <img alt="Stratus — Local-first engineering control plane" src="brand/hero-light.png" width="540">
+  </picture>
+</p>
 
-<p>
+<p align="center"><b>English</b> | <a href="README.ru.md">Русский</a></p>
+
+<p align="center">
+  <img src="brand/badge-status.png" alt="status: private beta" height="20">
+  <img src="brand/badge-license.png" alt="license: source-available (beta)" height="20">
+  <img src="brand/badge-platforms.png" alt="platforms: Windows, macOS, Linux" height="20">
+</p>
+
+<p align="center">
   <a href="#how-it-works">How it works</a> ·
   <a href="#what-the-backend-enforces">What the backend enforces</a> ·
   <a href="docs/architecture.md">Architecture</a> ·
@@ -20,11 +30,13 @@ Most AI coding tools work as a black box inside a single chat thread: the model 
 
 Stratus moves coordination, verification, and safety out of the prompt and into a local backend on your machine. You operate like the head of an engineering organization: you set goals, approve design calls, and watch every active job move across stages on one Work screen, while the backend enforces the rules between every step.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="brand/pipeline-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="brand/pipeline-light.png">
-  <img alt="Stratus pipeline: Triage and Plan, Build, Verify and Review, Land and Learn" src="brand/pipeline-light.png" width="880">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/pipeline-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="brand/pipeline-light.png">
+    <img alt="Stratus pipeline: Triage and Plan, Build, Verify and Review, Land and Learn" src="brand/pipeline-light.png" width="880">
+  </picture>
+</p>
 
 ## How it works
 
