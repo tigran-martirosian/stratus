@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 1024 1024" role="img">
+  <title>Stratus mark</title>
+  <style>:root{--c0:#6895f5;--c1:#4476ea;--c2:#2758d1}@media(prefers-color-scheme:dark){:root{--c0:#c9cff7;--c1:#8dadea;--c2:#5383d6}}</style>
+  <defs><clipPath id="mclip"><circle cx="512" cy="512" r="448"/></clipPath></defs><g clip-path="url(#mclip)"><rect x="0" y="64" width="1024" height="340" fill="var(--c0)"/><rect x="0" y="443" width="1024" height="273" fill="var(--c1)"/><rect x="0" y="756" width="1024" height="204" fill="var(--c2)"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="40" viewBox="0 0 164 40" role="img">
+  <title>Stratus</title>
+  <g transform="translate(2 4) scale(0.03125)"><defs><clipPath id="sl"><circle cx="512" cy="512" r="448"/></clipPath></defs><g clip-path="url(#sl)"><rect x="0" y="64" width="1024" height="340" fill="#6895f5"/><rect x="0" y="443" width="1024" height="273" fill="#4476ea"/><rect x="0" y="756" width="1024" height="204" fill="#2758d1"/></g></g>
+  <text x="46" y="29" fill="#0f172a" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6">Stratus</text>
+</svg>

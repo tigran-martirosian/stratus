@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible bug in a Stratus beta release.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Release version
+      placeholder: "v0.1.0-beta.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: "Exact command or action, expected result, and observed result."
+    validations:
+      required: true
